@@ -1,14 +1,12 @@
 import { GifCard } from "./GifCard"
-import type { Gif } from "../../mock-data/gifs.mock"
-import { useState } from "react"
+import type { Gif } from "../../gifs/interfaces/gif.interface"
 
 interface GifsContProps {
-    gifsArr?: Gif[]
+    gifs?: Gif[]
 }
 
 
-export function GifsContainer({ gifsArr = [] }: GifsContProps) {
-    const [gifs, setGifs] = useState(gifsArr)
+export function GifsContainer({ gifs = [] }: GifsContProps) {
     return (
         <section className="gifsContainer">
             {
