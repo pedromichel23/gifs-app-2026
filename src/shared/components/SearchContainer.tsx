@@ -22,8 +22,7 @@ export function SearchContainer({ onQuery }: SearchContainerProps) {
     }, [query, onQuery])
 
     const handleSearch = () => {
-        console.log("Se ejecuto handle search")
-        console.log("Se ejecuto onQuery de hableSearch de useEffect")
+        console.log("Se ejecuto handle search y onQuery")
         onQuery(query)
     }
 
