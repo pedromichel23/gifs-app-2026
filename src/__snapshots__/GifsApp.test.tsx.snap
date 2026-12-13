@@ -1,0 +1,43 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`GifsApp > should render component properly 1`] = `
+<div>
+  <header
+    class="contentCenter"
+  >
+    <h1>
+      Gifs App
+    </h1>
+    <p>
+      Descubre y comparte el gif
+    </p>
+  </header>
+  <main>
+    <section
+      class="searchContainer"
+    >
+      <input
+        placeholder="Buscar gifs"
+        type="text"
+        value=""
+      />
+      <button>
+        Buscar
+      </button>
+    </section>
+    <section
+      class="previousSearches"
+    >
+      <h2>
+        Busquedas previas
+      </h2>
+      <ul
+        class="previousSearchesList"
+      />
+    </section>
+    <section
+      class="gifsContainer"
+    />
+  </main>
+</div>
+`;
