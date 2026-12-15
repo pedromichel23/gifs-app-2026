@@ -1,4 +1,4 @@
-import { GifsContainer } from "./GifsContainer"
+import { GifsContainer } from "../../gifs/components/GifsContainer"
 import { PreviousSearches } from "./PreviousSearches"
 import { SearchContainer } from "./SearchContainer"
 import { useGifs } from "../../gifs/hooks/useGifs"
