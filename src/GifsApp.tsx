@@ -5,7 +5,7 @@ import { CustomHeader } from "./shared/components/CustomHeader";
 export function GifsApp() {
     return (
         <>
-            <CustomHeader />
+            <CustomHeader title="Gifs App" description="Descubre y comparte el gif" />
             <CustomContainer />
         </>
     )

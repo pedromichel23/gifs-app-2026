@@ -1,8 +1,13 @@
-export function CustomHeader() {
+interface CustomHeaderProps {
+    title: string;
+    description?: string;
+}
+
+export function CustomHeader({ title, description }: CustomHeaderProps) {
     return (
         <header className="contentCenter">
-            <h1>Gifs App</h1>
-            <p>Descubre y comparte el gif</p>
+            <h1>{title}</h1>
+            {description && <p>{description}</p>}
         </header>
     )
 }
